@@ -1,0 +1,99 @@
+const Signup = () => {
+
+const navigate = useNavigate();
+
+const signup = (e)=>{
+e.preventDefault();
+alert("Account Created Successfully!");
+navigate("/login");
+};
+
+return(
+
+<div style={{
+height:"80vh",
+display:"flex",
+justifyContent:"center",
+alignItems:"center",
+background:"linear-gradient(135deg,#4F46E5,#9333EA)"
+}}>
+
+<div style={{
+width:"400px",
+background:"white",
+padding:"40px",
+borderRadius:"14px",
+boxShadow:"0 10px 30px rgba(0,0,0,0.15)",
+textAlign:"center"
+}}>
+
+<h2 style={{marginBottom:"25px"}}>Create Account</h2>
+
+<form onSubmit={signup}>
+
+<input
+placeholder="Username"
+required
+style={{
+width:"100%",
+padding:"12px",
+marginBottom:"15px",
+borderRadius:"8px",
+border:"1px solid #ddd"
+}}
+/>
+
+<input
+placeholder="Email Address"
+required
+style={{
+width:"100%",
+padding:"12px",
+marginBottom:"15px",
+borderRadius:"8px",
+border:"1px solid #ddd"
+}}
+/>
+
+<input
+type="password"
+placeholder="Password"
+required
+style={{
+width:"100%",
+padding:"12px",
+marginBottom:"20px",
+borderRadius:"8px",
+border:"1px solid #ddd"
+}}
+/>
+
+<button
+style={{
+width:"100%",
+padding:"12px",
+background:"#4F46E5",
+color:"white",
+border:"none",
+borderRadius:"8px",
+fontWeight:"bold",
+cursor:"pointer",
+fontSize:"15px"
+}}
+>
+Create Account
+</button>
+
+</form>
+
+<p style={{marginTop:"15px",fontSize:"14px"}}>
+Already have an account? <Link to="/login">Login</Link>
+</p>
+
+</div>
+
+</div>
+
+);
+
+};
